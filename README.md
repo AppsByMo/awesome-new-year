@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[VectorAI](deals/synium/) (Dec 27) · [Logoist](deals/synium/) (Dec 27) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[VectorAI](deals/synium/) (Dec 27) · [Logoist](deals/synium/) (Dec 27) · [pCloud Family 2 TB](deals/pcloud/) (Dec 29) · [pCloud Family 5 TB](deals/pcloud/) (Dec 29) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 

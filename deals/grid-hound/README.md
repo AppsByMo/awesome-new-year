@@ -10,15 +10,11 @@ Plan land navigation routes using Military Grid Reference System coordinates.
 
 **Ends Jan 31 · ET** · Listed Dec 28, 2026
 
-**US$21.17 once**, down from US$29
+**US$21.17 once** (27% off), down from US$29
 
-Apple silicon Mac or 64-bit Windows. No account required. Maker code `NEWYEAR27`. Check the total before paying.
+Apple silicon Mac or 64-bit Windows. No account required.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
-
-## How to redeem
-
-Choose Pro on the pricing page and enter the licence key from your receipt. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.
 
 ## Which computers can run it?
 
@@ -34,4 +30,4 @@ Pro is a one-time purchase with no renewal.
 
 [All brands](../) · [Explore Fore Studio](../fore/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
-Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.
+Each product title links to the source. “Listed” means the public terms were reviewed.

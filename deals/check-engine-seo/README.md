@@ -10,15 +10,11 @@ Audit a website for SEO issues from your desktop.
 
 **Ends Jan 31 · ET** · Listed Dec 28, 2026
 
-**US$28.47 once**, down from US$39
+**US$28.47 once** (27% off), down from US$39
 
-Mac and Windows. One licence covers up to three computers. Maker code `NEWYEAR27`. Check the total before paying.
+Mac and Windows. One licence covers up to three computers.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
-
-## How to redeem
-
-Try the free scan, then select the paid licence on the pricing page. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.
 
 ## What does the free scan show?
 
@@ -34,4 +30,4 @@ Pay once for up to three computers.
 
 [All brands](../) · [Explore Startup Buffer](../startup-buffer/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
-Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.
+Each product title links to the source. “Listed” means the public terms were reviewed.

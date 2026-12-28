@@ -75,8 +75,7 @@ export function profiles(sections) {
           ? 'Sign in to GitHub Education, verify enrollment and find **'+b.name+'** in the Student Developer Pack. Check when access ends before activating.'
           : 'Open the linked product above to confirm current eligibility and pricing.'])
       ] : [
-      '## ' + (archive ? 'How the offer worked' : 'How to redeem'),
-      b.how,
+      ...(b.how ? ['## ' + (archive ? 'How the offer worked' : 'How to redeem'), b.how] : []),
       '## ' + b.question,
       b.answer,
       '## ' + (statuses === 'Ongoing' || ['slanted','pointblank','great-learning','learners-ink'].includes(b.slug) ? 'Access and extra costs' : 'Renewal and licence terms'),
@@ -84,7 +83,8 @@ export function profiles(sections) {
       '---',
       '[Download the '+b.name+' sharing kit](https://dealatlas.github.io/awesome-new-year/deals/'+b.slug+'/#share-kit)',
       '[All brands](../) · [Explore ' + related.name + '](../' + related.slug + '/) · [Report a correction](' + report + ')',
-      'Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.'
+      'Each product title links to the source. “Listed” means the public terms were reviewed.' +
+        (b.how === null ? '' : ' Confirm your region and final amount at checkout.')
     ].join('\n\n') + '\n'
     return { ...b, summary, rows, statuses, md }
   })

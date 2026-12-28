@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 209 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 216 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -43,7 +43,9 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Cal.com](cal-com/) | Cal.com Personal | Free tier |
 | [Camber](camber/) | Camber Student | Student benefit |
 | [Canva](canva/) | Canva Free | Free tier |
+| [Card Lifeboat](card-lifeboat/) | Card Lifeboat | Seasonal |
 | [CARTO](carto/) | CARTO Student | Student benefit |
+| [Check Engine SEO](check-engine-seo/) | Check Engine SEO | Seasonal |
 | [Clerk](clerk/) | Clerk Student | Student benefit |
 | [ClickUp](clickup/) | ClickUp Free | Free tier |
 | [Cloudflare](cloudflare/) | Cloudflare for Startups, Cloudflare Pages, Cloudflare D1, Cloudflare Workers AI, Cloudflare R2 Standard | Ongoing · Free tier |
@@ -53,6 +55,7 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [ConfigCat](configcat/) | ConfigCat Student | Student benefit |
 | [Convex](convex/) | Convex Free | Free tier |
 | [CopVPN](copvpn/) | CopVPN | Upcoming |
+| [Crisp Video](crisp/) | Crisp Pro | Seasonal |
 | [Dashlane](dashlane/) | Dashlane Student | Student benefit |
 | [DataCamp](datacamp/) | DataCamp Student | Student benefit |
 | [Datadog](datadog/) | Datadog Student | Student benefit |
@@ -67,6 +70,7 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [DomainMarket](domainmarket/) | DomainMarket renewal, DomainMarket new hosting | Seasonal |
 | [Doppler](doppler/) | Doppler Student | Student benefit |
 | [Dropbox](dropbox/) | Dropbox Basic | Free tier |
+| [Dropify](dropify/) | Dropify All Access | Seasonal |
 | [DxO](dxo/) | DxO holiday sale | Seasonal |
 | [E-ICEBLUE](e-iceblue/) | E-ICEBLUE Spire | Seasonal |
 | [Educative](educative/) | Educative Student | Student benefit |
@@ -91,6 +95,7 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [GoRails](gorails/) | GoRails Student | Student benefit |
 | [Grafana Labs](grafana-labs/) | Grafana Cloud Free | Free tier |
 | [Great Learning](great-learning/) | Great Learning | Seasonal |
+| [Grid Hound](grid-hound/) | Grid Hound Pro | Seasonal |
 | [Groq](groq/) | GroqCloud Free | Free tier |
 | [Harvard CS50](harvard-cs50/) | CS50 Introduction to Computer Science, CS50 Python, CS50 SQL, CS50 Artificial Intelligence with Python, CS50 Web Programming, CS50 Cybersecurity, CS50 R Programming, CS50 Computer Science for Business Professionals, CS50 Scratch, CS50 Computer Science for Lawyers, CS50 Understanding Technology | Free tier |
 | [HazeOver](hazeover/) | HazeOver Student | Student benefit |
@@ -141,6 +146,7 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [OpenAI](openai/) | Codex Free, ChatGPT Free | Free tier |
 | [Oracle Cloud](oracle-cloud/) | Oracle Cloud Free Tier | Ongoing |
 | [Ottomatic](ottomatic/) | Ottomatic Pro | Seasonal |
+| [Outlier](outlier/) | Outlier Pro | Seasonal |
 | [OwnWebServers](ownwebservers/) | OwnWebServers | Seasonal |
 | [Pageclip](pageclip/) | Pageclip Student | Student benefit |
 | [PaneFlow](paneflow/) | PaneFlow | Seasonal |
@@ -186,6 +192,7 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [t0ggles](t0ggles/) | t0ggles | Seasonal |
 | [Tailscale](tailscale/) | Tailscale Personal | Free tier |
 | [Testmail](testmail/) | Testmail Student | Student benefit |
+| [ThemeAtelier](themeatelier/) | ThemeAtelier | Seasonal |
 | [ThemeIsle](themeisle/) | ThemeIsle Student | Student benefit |
 | [Themewinter](themewinter/) | Themewinter | Seasonal |
 | [ToDiagram](todiagram/) | ToDiagram Student | Student benefit |

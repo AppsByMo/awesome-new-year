@@ -4,6 +4,62 @@ function brand(slug, name, products, summary, how, question, answer, renewal, re
   brands.push({slug, name, products: products.split('|'), summary, how, question, answer, renewal, related})
 }
 
+brand('dropify','Dropify','Dropify All Access',
+  'Track merchandise releases and restocks with email or Discord alerts.',
+  'Sign in and select All Access. New accounts get seven days of access without a card.',
+  'How long does paid access last?',
+  'You keep access for as long as Dropify offers the plan.',
+  'There is no recurring charge.',
+  'startup-buffer')
+
+brand('themeatelier','ThemeAtelier','ThemeAtelier',
+  'Compare individual WordPress plugins with the seven-plugin bundle.',
+  'Select a plugin and licence term. The seller applies the discount at checkout.',
+  'Which bundles qualify?',
+  'Only the unlimited-site bundle has a holiday price. The five-site and 25-site options keep their usual prices.',
+  'The unlimited-site bundle normally costs US$239.40 per year. Lifetime licences need no renewal.',
+  'wpmet')
+
+brand('crisp','Crisp Video','Crisp Pro',
+  'Restore noisy video and upscale footage locally.',
+  'Choose Crisp Pro and check the total before paying. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.',
+  'Can I use it on Windows?',
+  'Yes. AI upscaling requires Vulkan support. On a Mac, you need Apple silicon.',
+  'One payment covers up to three computers and updates in the 1.x series.',
+  'dxo')
+
+brand('outlier','Outlier','Outlier Pro',
+  'Run AI models locally and work with code on a Mac.',
+  'Try Nano or Lite for free before choosing Pro. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.',
+  'What does Pro add on Windows?',
+  'Pro adds web search, projects and memory. The larger models and coding agent require an Apple silicon Mac.',
+  'The licence covers up to three computers for as long as Outlier exists.',
+  'degird')
+
+brand('check-engine-seo','Check Engine SEO','Check Engine SEO',
+  'Audit a website for SEO issues from your desktop.',
+  'Try the free scan, then select the paid licence on the pricing page. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.',
+  'What does the free scan show?',
+  'It lists the issues it finds and explains how to fix the most serious one.',
+  'Pay once for up to three computers.',
+  'startup-buffer')
+
+brand('card-lifeboat','Card Lifeboat','Card Lifeboat',
+  'Scan a memory card for lost photos.',
+  'Preview the files you want to recover before buying a licence. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.',
+  'Can I try recovery first?',
+  'The free version lets you scan, preview and save up to ten files.',
+  'The one-time licence covers up to three Macs or PCs.',
+  'dxo')
+
+brand('grid-hound','Grid Hound','Grid Hound Pro',
+  'Plan land navigation routes using Military Grid Reference System coordinates.',
+  'Choose Pro on the pricing page and enter the licence key from your receipt. The maker supplied NEWYEAR27 for this sale. Check the total at checkout.',
+  'Which computers can run it?',
+  'Use a Mac with Apple silicon and macOS 14 or later, or a 64-bit Windows PC.',
+  'Pro is a one-time purchase with no renewal.',
+  'fore')
+
 brand('startup-buffer','Startup Buffer','Startup Buffer Power|Startup Buffer Vanta',
   'Compare 14-day and 90-day homepage placements for a startup listed in the directory.',
   'Choose Power or Vanta on the promotion page and check the discounted total. Select your existing listing or submit your startup after checkout. Homepage placement starts when the listing goes live.',

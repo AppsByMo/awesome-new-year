@@ -12,7 +12,7 @@ Run AI models locally and work with code on a Mac.
 
 **US$28.47 once** (27% off), down from US$39
 
-Coding agent on Apple silicon Macs. Windows runs Nano and Lite only.
+Coding agent on Apple silicon Macs. Windows runs Nano and Lite only. Code `NEWYEAR27`.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

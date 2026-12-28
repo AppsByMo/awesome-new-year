@@ -12,7 +12,7 @@ Plan land navigation routes using Military Grid Reference System coordinates.
 
 **US$21.17 once** (27% off), down from US$29
 
-Apple silicon Mac or 64-bit Windows. No account required.
+Apple silicon Mac or 64-bit Windows. No account required. Code `NEWYEAR27`.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

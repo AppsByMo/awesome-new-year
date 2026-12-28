@@ -12,7 +12,7 @@ Restore noisy video and upscale footage locally.
 
 **US$13.87 once** (27% off), down from US$19
 
-Mac and Windows. Up to three computers. Includes 1.x updates.
+Mac and Windows. Up to three computers. Includes 1.x updates. Code `NEWYEAR27`.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

@@ -12,7 +12,7 @@ Audit a website for SEO issues from your desktop.
 
 **US$28.47 once** (27% off), down from US$39
 
-Mac and Windows. One licence covers up to three computers.
+Mac and Windows. One licence covers up to three computers. Code `NEWYEAR27`.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

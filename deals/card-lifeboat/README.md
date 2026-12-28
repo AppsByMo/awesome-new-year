@@ -12,7 +12,7 @@ Scan a memory card for lost photos.
 
 **US$21.17 once** (27% off), down from US$29
 
-Mac and Windows. Preview photos before paying. Up to three computers.
+Mac and Windows. Preview photos before paying. Up to three computers. Code `NEWYEAR27`.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

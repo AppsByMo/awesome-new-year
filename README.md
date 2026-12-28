@@ -50,7 +50,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 | RackVector × DealAtlas | What you pay | Code | Availability |
 | --- | --- | --- | --- |
 | **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | Starter available at last check · Ends Jan 10, 2027, Sydney time |
-| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$500 off** the first year · RTX 5090 $1,499 · A100 $2,699 · H100 $5,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |
+| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$200 off** the first year · RTX 5090 $1,799 · A100 $4,399 · H100 $10,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |
 
 [Compare 4 VPS plans and 6 GPUs](deals/rackvector/)
 <!-- /featured -->
@@ -160,7 +160,7 @@ Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-h
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
 | [Massed Compute RTX PRO 6000](https://massedcompute.com/rtx-pro-6000-year-end/) · Blackwell, 96 GB per GPU | **$7.97/hr for 4 GPUs or $15.94/hr for 8** | New deployments with `RTXP6K-YE26`. One code per account while capacity lasts. Stopped instances still accrue charges until deleted. | Dec 31 · 23:59 UTC | Listed Dec 24, 2026 |
-| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental | **$500 off the first year** · RTX 5090 $1,499, A100 $2,699, H100 $5,699 | `AWESOME-GPU` applies to the first annual invoice on six models. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout, quantity 1, region unrecorded |
+| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental | **$200 off the first year** · RTX 5090 $1,799, A100 $4,399, H100 $10,699 | `AWESOME-GPU` applies to the first annual invoice on six models. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 28, 2026 · DealAtlas · public USD checkout, quantity 1, region unrecorded |
 
 Brand guides · [Massed Compute](deals/massed-compute/) · [RackVector](deals/rackvector/)
 

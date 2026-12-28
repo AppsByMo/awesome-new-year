@@ -35,7 +35,7 @@ export async function availability(now, publish, source) {
 export function updateDetails(md, state) {
   return md.replace(/^> \*\*AWESOME-NY\*\*.*$/m, '> **AWESOME-NY** · ' + status[state] + '.')
     .replace(/^> \*\*AWESOME-GPU\*\*.*$/m, '> **AWESOME-GPU** · ' + (state === 'ended'
-      ? 'Offer ended.' : '$500 off the first yearly invoice through Jan 10, 2027, Sydney time.'))
+      ? 'Offer ended.' : '$200 off the first yearly invoice through Jan 10, 2027, Sydney time.'))
 }
 
 export function feature(source, state) {
@@ -46,7 +46,7 @@ export function feature(source, state) {
     '| RackVector × DealAtlas | What you pay | Code | Availability |',
     '| --- | --- | --- | --- |',
     ...closed ? [] : ['| **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | ' + label + ' |'],
-    '| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$500 off** the first year · RTX 5090 $1,499 · A100 $2,699 · H100 $5,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |',
+    '| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$200 off** the first year · RTX 5090 $1,799 · A100 $4,399 · H100 $10,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |',
     '', '[Compare 4 VPS plans and 6 GPUs](deals/rackvector/)'
   ].join('\n')
   let result = source.replace(/<!-- featured -->[^]*?<!-- \/featured -->/, () =>
@@ -81,8 +81,8 @@ export function highlights(state) {
       <b>RackVector · Linux VPS</b><strong>$0.99/mo effective</strong>
       <span>$53.60 upfront for 54 months</span><span><code>AWESOME-NY</code></span><small>${status[state]}</small></a>`}
     <a href="deals/rackvector/#dedicated-gpus">
-      <b>RackVector · Dedicated GPU</b><strong>$500 off year one</strong>
-      <span>RTX 5090 $1,499 · A100 $2,699 · H100 $5,699</span><span><code>AWESOME-GPU</code></span><small>Ends Jan 10, 2027, Sydney time</small></a>
+      <b>RackVector · Dedicated GPU</b><strong>$200 off year one</strong>
+      <span>RTX 5090 $1,799 · A100 $4,399 · H100 $10,699</span><span><code>AWESOME-GPU</code></span><small>Ends Jan 10, 2027, Sydney time</small></a>
     </div>
     <small><a href="deals/rackvector/">Compare VPS and GPU plans →</a></small>
   </aside>`

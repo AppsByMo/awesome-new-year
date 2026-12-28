@@ -38,24 +38,24 @@ Choose your billing cycle on the [RackVector VPS page](https://rackvector.com/aw
 
 ## Dedicated GPUs
 
-> **AWESOME-GPU** · $500 off the first yearly invoice through Jan 10, 2027, Sydney time.
+> **AWESOME-GPU** · $200 off the first yearly invoice through Jan 10, 2027, Sydney time.
 
 [Choose a GPU](https://rackvector.com/awesome-gpu) and review the annual checkout. The discount applies once per qualifying order, even if you select several GPUs. It does not add money to your wallet. Hourly and monthly rentals are excluded.
 
 | GPU | VRAM | First year | Standard annual price |
 | --- | ---: | ---: | ---: |
-| RTX 4090 | 24 GB | **$999** | $1,499 |
-| RTX 5090 | 32 GB | **$1,499** | $1,999 |
-| A100 | 80 GB | **$2,699** | $3,199 |
-| RTX PRO 6000 | 96 GB | **$4,499** | $4,999 |
-| H100 | 80 GB | **$5,699** | $6,199 |
-| H200 | 141 GB | **$9,499** | $9,999 |
+| RTX 4090 | 24 GB | **$1,299** | $1,499 |
+| RTX 5090 | 32 GB | **$1,799** | $1,999 |
+| A100 | 80 GB | **$4,399** | $4,599 |
+| RTX PRO 6000 | 96 GB | **$5,699** | $5,899 |
+| H100 | 80 GB | **$10,699** | $10,899 |
+| H200 | 141 GB | **$15,799** | $15,999 |
 
-At the listed rates, an RTX 4090 costs $999 for the first year and $1,499 for the next, or **$2,498 over two years**. Confirm the renewal price and stock for your region at checkout.
+At the listed rates, an RTX 4090 costs $1,299 for the first year and $1,499 for the next, or **$2,798 over two years**. Confirm the renewal price and stock for your region at checkout.
 
 ### Sources and corrections
 
-Both promotions have a Jan 10, 2027 deadline in Sydney (12:59 UTC on Jan 10). The VPS promotion may close sooner. Prices reviewed Dec 23, 2026. The VPS figures come from the announced plans. GPU totals were visible at public checkout for one GPU. No purchase was made.
+Both promotions have a Jan 10, 2027 deadline in Sydney (12:59 UTC on Jan 10). The VPS promotion may close sooner. The VPS figures come from the plans announced Dec 23, 2026. DealAtlas checked the six GPU totals on Dec 28, 2026 at public USD checkout for one GPU per plan. Region unrecorded. No purchase was made.
 
 [Compare VPS costs](https://dealatlas.github.io/awesome-new-year/2027/vps-deals/) · [All brands](../) · [Browse all deals](https://dealatlas.github.io/awesome-new-year/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 

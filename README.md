@@ -57,7 +57,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[Startup Buffer Power](deals/startup-buffer/) (Dec 27) · [Startup Buffer Vanta](deals/startup-buffer/) (Dec 27) · [FibAlgo Ultimate](deals/fibalgo/) (Dec 25) · [image2ai](deals/image2ai/) (Dec 24) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[Card Lifeboat](deals/card-lifeboat/) (Dec 28) · [Check Engine SEO](deals/check-engine-seo/) (Dec 28) · [Crisp Pro](deals/crisp/) (Dec 28) · [Dropify All Access](deals/dropify/) (Dec 28) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 

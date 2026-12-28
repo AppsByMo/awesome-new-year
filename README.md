@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![328 listings](https://img.shields.io/badge/listings-328-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![144 seasonal](https://img.shields.io/badge/seasonal-144-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![209 brands](https://img.shields.io/badge/brands-209-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![324 listings](https://img.shields.io/badge/listings-324-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![140 seasonal](https://img.shields.io/badge/seasonal-140-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![209 brands](https://img.shields.io/badge/brands-209-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -16,9 +16,9 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 
 | Build & deploy | Create & work |
 | --- | --- |
-| 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (16)](#design-and-video) |
+| 🤖 [AI and automation (8)](#ai-and-automation) | 🎨 [Design and video (14)](#design-and-video) |
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (29)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
+| ☁️ [Hosting and domains (29)](#hosting-and-domains) | 📋 [Business and productivity (15)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 | 🔒 [Security and storage (4)](#security-and-storage) | 📈 [Marketing and sales (3)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[VectorAI](deals/synium/) (Dec 27) · [Logoist](deals/synium/) (Dec 27) · [pCloud Family 2 TB](deals/pcloud/) (Dec 29) · [pCloud Family 5 TB](deals/pcloud/) (Dec 29) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[pCloud Family 2 TB](deals/pcloud/) (Dec 29) · [pCloud Family 5 TB](deals/pcloud/) (Dec 29) · [RackVector Year-End VPS](deals/rackvector/) (Dec 30 · Sydney time) · [Divi People plugins](deals/divi-people/) (Dec 30 · 11:59 p.m. GMT+6) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -69,7 +69,6 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [VectorAI](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · Mac, iPhone and iPad app | **$9.99**, down from $19.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
 | [serverserv n8n](https://serverserv.com/new-year-hosting-deals) · self-hosted workflow automation | **$1 first month** | Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically. | Dec 31 | Listed Dec 24, 2026 |
 | [serverserv OpenClaw](https://serverserv.com/new-year-hosting-deals) · personal AI agent hosting | **$1 first month** | Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically. | Dec 31 | Listed Dec 24, 2026 |
 | [GetGenie AI](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · SEO research and writing for WordPress | **Up to 50% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
@@ -79,7 +78,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 | [Flowvdo](https://degird.com/blog/degird-new-year-deals-2027) · Google Flow video workflow | **60% off** paid plans | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [MCPMate](https://mcpmate.io/) | **55% off Pro** | Use CHRISTMAS55 for the WordPress connector. Check licence duration and renewal in cart. | Jan 10 · UTC | Listed Dec 24, 2026 |
 
-Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MCPMate](deals/mcpmate/) · [serverserv](deals/serverserv/) · [Synium Software](deals/synium/)
+Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MCPMate](deals/mcpmate/) · [serverserv](deals/serverserv/)
 
 [Back to categories](#browse-by-category)
 
@@ -169,8 +168,6 @@ Brand guides · [Massed Compute](deals/massed-compute/) · [RackVector](deals/ra
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Logoist](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · logo and vector graphics editor | **$19.99**, down from $39.99 | App Store sale price. Available on Mac, iPhone, and iPad. | Dec 27 | Listed Dec 23, 2026 |
-| [Vectorize](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · vector conversion for Mac, iPhone and iPad | **$9.99**, down from $19.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
 | [TT Espina](https://typetype.org/fonts/tt-espina/) · 7-style font family | **From $19.25 per style** | Family from $54.45. Match licence use and duration when comparing quotes. | Jan 1 | Listed Dec 24, 2026 |
 | [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale) · AI image generator and photo editor | **$190.80 for one year** of Pro, down from $226.80, before tax | Auto-applied. Renews at $190.80. Max is $334.80, down from $418.80. Monthly plans and credit packs are not included. | Jan 2 · 11:59 p.m. ET | Listed Dec 24, 2026 |
 | [DxO holiday sale](https://www.dxo.com/en/news/introducing-holiday-season) · photo editing software and upgrades | **Up to 50% off** | Automatic, bundles excluded. Eligible new or free Canva users can claim three months of Canva Pro within three days of a qualifying purchase. No bonus on gift cards. | Jan 3 | Listed Dec 24, 2026 |
@@ -186,7 +183,7 @@ Brand guides · [Massed Compute](deals/massed-compute/) · [RackVector](deals/ra
 | [TT Livret](https://typetype.org/fonts/tt-livret/) · 32-style font family | **From $23.40 per style** | Family from $209.40. Match licence use and duration when comparing quotes. | Jan 29 | Listed Dec 24, 2026 |
 | [Linotype BioPlasm](https://www.myfonts.com/blogs/typography-culture/the-font-for-pantone-color-of-the-year-2027-get-bioplasm-free/) · display font | **Free desktop licence** | Apply `AQUASPLASH` at MyFonts for one desktop user. Check other rights separately. | Jan 31 | Listed Dec 24, 2026 |
 
-Brand guides · [Degird](deals/degird/) · [DxO](deals/dxo/) · [image2ai](deals/image2ai/) · [MyFonts](deals/myfonts/) · [PaneFlow](deals/paneflow/) · [Synium Software](deals/synium/) · [TypeType](deals/typetype/)
+Brand guides · [Degird](deals/degird/) · [DxO](deals/dxo/) · [image2ai](deals/image2ai/) · [MyFonts](deals/myfonts/) · [PaneFlow](deals/paneflow/) · [TypeType](deals/typetype/)
 
 [Back to categories](#browse-by-category)
 
@@ -216,7 +213,6 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [iFinance](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · personal budgeting on Mac, iPhone and iPad | **$19.99**, down from $39.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
 | [Namecheap Business Email](https://www.namecheap.com/promos/coupons/) · business mailboxes | **$11.30 for one year** on Launch | `WRAPPE`. Plan and term determine the discount. | Dec 31 | Listed Dec 23, 2026 |
 | [Rox Appointment Booking](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · scheduling and deposits | **Up to 57% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
 | [PopupKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress popups | **Up to 35% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
@@ -233,7 +229,7 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | [DEVONthink](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | WINTERFEST2026 applies to purchases, extra seats and upgrades. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 | [DEVONagent Pro](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | Use WINTERFEST2026 for Mac web search. Upgrades qualify. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 
-Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -628,6 +624,10 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [VectorAI](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · Mac, iPhone and iPad app | **$9.99**, down from $19.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
+| [Logoist](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · logo and vector graphics editor | **$19.99**, down from $39.99 | App Store sale price. Available on Mac, iPhone, and iPad. | Dec 27 | Listed Dec 23, 2026 |
+| [Vectorize](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · vector conversion for Mac, iPhone and iPad | **$9.99**, down from $19.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
+| [iFinance](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · personal budgeting on Mac, iPhone and iPad | **$19.99**, down from $39.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
 | [Zsolnet Business Web Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites and 50 GB SSD | **$75 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
 | [Zsolnet Business WordPress Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites with WooCommerce support | **$85 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
 | [Zsolnet Business Email Hosting](https://www.zsolnet.com/en/holiday-sale) · 15 mailboxes with 10 GB each | **$60 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |

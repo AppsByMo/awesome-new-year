@@ -182,7 +182,7 @@ Browse 209 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Supabase](supabase/) | Supabase Free | Free tier |
 | [Swiper Studio](swiper-studio/) | Swiper Studio Individual | Seasonal |
 | [SymfonyCasts](symfonycasts/) | SymfonyCasts Student | Student benefit |
-| [Synium Software](synium/) | VectorAI, Logoist, Vectorize, iFinance | Seasonal |
+| [Synium Software](synium/) | VectorAI, Logoist, Vectorize, iFinance | Archived |
 | [t0ggles](t0ggles/) | t0ggles | Seasonal |
 | [Tailscale](tailscale/) | Tailscale Personal | Free tier |
 | [Testmail](testmail/) | Testmail Student | Student benefit |

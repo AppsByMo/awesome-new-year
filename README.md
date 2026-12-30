@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![331 listings](https://img.shields.io/badge/listings-331-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![147 seasonal](https://img.shields.io/badge/seasonal-147-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![216 brands](https://img.shields.io/badge/brands-216-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![327 listings](https://img.shields.io/badge/listings-327-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![143 seasonal](https://img.shields.io/badge/seasonal-143-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![216 brands](https://img.shields.io/badge/brands-216-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -20,7 +20,7 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | 🛠️ [Developer tools (25)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
 | ☁️ [Hosting and domains (29)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
-| 🔒 [Security and storage (5)](#security-and-storage) | 📈 [Marketing and sales (5)](#marketing-and-sales) |
+| 🔒 [Security and storage (1)](#security-and-storage) | 📈 [Marketing and sales (5)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
 
 **Year-round programs** · [Ongoing cloud credits](#ongoing-cloud-credits) · [Free developer tools](#free-developer-tools) · [GitHub Student Deals](#github-student-deals) · [AI coding assistants](#ai-coding-assistants) · [AI chat and inference](#ai-chat-and-inference) · [Creative AI and video](#creative-ai-and-video) · [VPN and security](#vpn-and-security) · [Cloud storage](#cloud-storage) · [GPU notebooks](#gpu-notebooks) · [Startup programs](#startup-programs) · [Desktop and productivity](#desktop-and-productivity) · [Marketing and SEO](#marketing-and-seo) · [Free learning](#free-learning)
@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[pCloud Family 2 TB](deals/pcloud/) (Dec 29) · [pCloud Family 5 TB](deals/pcloud/) (Dec 29) · [RackVector Year-End VPS](deals/rackvector/) (Dec 30 · Sydney time) · [Divi People plugins](deals/divi-people/) (Dec 30 · 11:59 p.m. GMT+6) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[RackVector Year-End VPS](deals/rackvector/) (Dec 30 · Sydney time) · [Divi People plugins](deals/divi-people/) (Dec 30 · 11:59 p.m. GMT+6) · [xCloud VPS 6 GB](deals/xcloud/) (Dec 30) · [xCloud VPS 16 GB](deals/xcloud/) (Dec 30) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -266,13 +266,9 @@ Brand guides · [ASO Atlas](deals/aso-atlas/) · [Check Engine SEO](deals/check-
 
 | Product | Price or benefit | Conditions | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [pCloud Family 2 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$549 once for lifetime storage, down from $999** | Shared family capacity for up to five people with private spaces. | Dec 29 | Listed Dec 24, 2026 |
-| [pCloud Family 5 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$999 once for lifetime storage** | Five family members share the pool. Usual price $1,999. Check allocation per person. | Dec 29 | Listed Dec 24, 2026 |
-| [pCloud Family 10 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$1399 once for lifetime storage** | Up to five people across the same 10 TB pool. Regular price $3,499. | Dec 29 | Listed Dec 24, 2026 |
-| [pCloud Family 3-in-1](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$759 once for the lifetime bundle** | Includes family storage, Pass Family and Encryption. Review capacity and supported devices. | Dec 29 | Listed Dec 24, 2026 |
 | [Card Lifeboat](https://cardlifeboat.com/pricing/) · memory card photo recovery | **US$21.17 once** (27% off), down from US$29 | Mac and Windows. Preview photos before paying. Up to three computers. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
 
-Brand guides · [Card Lifeboat](deals/card-lifeboat/) · [pCloud](deals/pcloud/)
+Brand guides · [Card Lifeboat](deals/card-lifeboat/)
 
 ## Hardware
 
@@ -631,6 +627,10 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [pCloud Family 2 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$549 once for lifetime storage, down from $999** | Shared family capacity for up to five people with private spaces. | Dec 29 | Listed Dec 24, 2026 |
+| [pCloud Family 5 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$999 once for lifetime storage** | Five family members share the pool. Usual price $1,999. Check allocation per person. | Dec 29 | Listed Dec 24, 2026 |
+| [pCloud Family 10 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$1399 once for lifetime storage** | Up to five people across the same 10 TB pool. Regular price $3,499. | Dec 29 | Listed Dec 24, 2026 |
+| [pCloud Family 3-in-1](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$759 once for the lifetime bundle** | Includes family storage, Pass Family and Encryption. Review capacity and supported devices. | Dec 29 | Listed Dec 24, 2026 |
 | [VectorAI](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · Mac, iPhone and iPad app | **$9.99**, down from $19.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
 | [Logoist](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · logo and vector graphics editor | **$19.99**, down from $39.99 | App Store sale price. Available on Mac, iPhone, and iPad. | Dec 27 | Listed Dec 23, 2026 |
 | [Vectorize](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · vector conversion for Mac, iPhone and iPad | **$9.99**, down from $19.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |

@@ -150,7 +150,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [OwnWebServers](ownwebservers/) | OwnWebServers | Seasonal |
 | [Pageclip](pageclip/) | Pageclip Student | Student benefit |
 | [PaneFlow](paneflow/) | PaneFlow | Seasonal |
-| [pCloud](pcloud/) | pCloud Family 2 TB, pCloud Family 5 TB, pCloud Family 10 TB, pCloud Family 3-in-1 | Seasonal |
+| [pCloud](pcloud/) | pCloud Family 2 TB, pCloud Family 5 TB, pCloud Family 10 TB, pCloud Family 3-in-1 | Archived |
 | [PlayStation](playstation/) | EA Sports FC 27 Standard | Seasonal |
 | [Plugin Boutique](plugin-boutique/) | Plugin Boutique Holiday Sale | Seasonal |
 | [POEditor](poeditor/) | POEditor Student | Student benefit |

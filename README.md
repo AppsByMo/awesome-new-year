@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![327 listings](https://img.shields.io/badge/listings-327-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![143 seasonal](https://img.shields.io/badge/seasonal-143-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![216 brands](https://img.shields.io/badge/brands-216-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![142 seasonal](https://img.shields.io/badge/seasonal-142-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![216 brands](https://img.shields.io/badge/brands-216-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -18,7 +18,7 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | --- | --- |
 | 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
 | 🛠️ [Developer tools (25)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (29)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
+| ☁️ [Hosting and domains (28)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 | 🔒 [Security and storage (1)](#security-and-storage) | 📈 [Marketing and sales (5)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[RackVector Year-End VPS](deals/rackvector/) (Dec 30 · Sydney time) · [Divi People plugins](deals/divi-people/) (Dec 30 · 11:59 p.m. GMT+6) · [xCloud VPS 6 GB](deals/xcloud/) (Dec 30) · [xCloud VPS 16 GB](deals/xcloud/) (Dec 30) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[Divi People plugins](deals/divi-people/) (Dec 30 · 11:59 p.m. GMT+6) · [xCloud VPS 6 GB](deals/xcloud/) (Dec 30) · [xCloud VPS 16 GB](deals/xcloud/) (Dec 30) · [serverserv n8n](deals/serverserv/) (Dec 31) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -121,7 +121,6 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
 | [xCloud VPS 6 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$270 upfront for 24 months** | 4 vCPU, 100 GB NVMe. Panel included. Add-ons free for 12 months. Regular renewal, while stock lasts. | Dec 30 | Listed Dec 24, 2026 |
 | [xCloud VPS 16 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$504 upfront for 24 months** | 6 vCPU, 200 GB NVMe. Panel included. Add-ons free for year one. Regular renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
 | [xCloud VPS 24 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$714 upfront for 24 months** | 8 vCPU, 300 GB NVMe. Add-ons free for year one. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
@@ -627,6 +626,7 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
 | [pCloud Family 2 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$549 once for lifetime storage, down from $999** | Shared family capacity for up to five people with private spaces. | Dec 29 | Listed Dec 24, 2026 |
 | [pCloud Family 5 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$999 once for lifetime storage** | Five family members share the pool. Usual price $1,999. Check allocation per person. | Dec 29 | Listed Dec 24, 2026 |
 | [pCloud Family 10 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$1399 once for lifetime storage** | Up to five people across the same 10 TB pool. Regular price $3,499. | Dec 29 | Listed Dec 24, 2026 |

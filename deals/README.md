@@ -163,7 +163,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Proof](proof/) | Proof developer tools | Seasonal |
 | [Proton](proton/) | Proton VPN Free, Proton Mail Free | Free tier |
 | [QloudHost](qloudhost/) | QloudHost dedicated servers, QloudHost VPS | Seasonal |
-| [RackVector](rackvector/) | RackVector Year-End VPS, RackVector Starter VPS, RackVector Yearly GPU | Seasonal |
+| [RackVector](rackvector/) | RackVector Starter VPS, RackVector Yearly GPU, RackVector Year-End VPS | Seasonal · Archived |
 | [Railway](railway/) | Railway Free | Ongoing |
 | [Raycast](raycast/) | Raycast Free | Free tier |
 | [Redis](redis/) | Redis Cloud Free | Free tier |
